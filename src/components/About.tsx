@@ -7,7 +7,7 @@ const About: React.FC = () => {
   const aboutRef = useRef<HTMLElement | null>(null);
 
   return (
-    <section
+<section
       ref={aboutRef}
       id="about"
       className={`${inter.className} w-full max-w-4xl mx-auto px-6 py-20`}
@@ -22,51 +22,37 @@ const About: React.FC = () => {
         I&apos;m a dedicated
         <span className="text-emerald-400 font-semibold">
           {" "}
-          full-stack developer 
+          full-stack engineer
         </span>
-         with a Master&apos;s degree in Computer Science from Texas Tech
-        University. I take pride in building
+        {" "}with a Master&apos;s degree in Computer Science from Texas Tech
+        University. I specialize in building
         <span className="text-emerald-400 font-semibold"> scalable</span> and
-        <span className="text-emerald-400 font-semibold"> modern</span> web
-        applications that are optimized for performance and maintainability.
+        <span className="text-emerald-400 font-semibold"> reliable</span> enterprise
+        applications that optimize complex business operations and handle high-volume transactions.
         <br />
         <br />
-        My frontend experience includes crafting intuitive UIs using
-        <span className="text-emerald-400 font-semibold"> React</span>,
-        <span className="text-emerald-400 font-semibold"> Next.js</span>, and
-        <span className="text-emerald-400 font-semibold"> TypeScript</span>,
-        styled with
-        <span className="text-emerald-400 font-semibold"> Tailwind CSS</span>
-        for rapid and responsive design. On the backend, I build robust APIs
-        with
-        <span className="text-emerald-400 font-semibold"> FastAPI</span> and
+        My frontend experience revolves around crafting intuitive user interfaces using
+        <span className="text-emerald-400 font-semibold"> React.js</span> and
+        <span className="text-emerald-400 font-semibold"> TypeScript</span>. 
+        On the backend, I architect secure, HIPAA-compliant microservices with
+        <span className="text-emerald-400 font-semibold"> Java</span> and
         <span className="text-emerald-400 font-semibold"> Spring Boot</span>,
-        paired with databases like
-        <span className="text-emerald-400 font-semibold"> PostgreSQL</span> and
-        <span className="text-emerald-400 font-semibold"> MongoDB</span> to
-        manage data effectively.
+        paired with relational databases like
+        <span className="text-emerald-400 font-semibold"> PostgreSQL</span>. 
+        I also bring hands-on experience modernizing internal tools with
+        <span className="text-emerald-400 font-semibold"> SAP</span> and deploying resilient systems via
+        <span className="text-emerald-400 font-semibold"> AWS</span> and
+        <span className="text-emerald-400 font-semibold"> Docker</span>.
         <br />
         <br />
-        I&apos;m passionate about solving
+        Having driven technical solutions across
+        <span className="text-emerald-400 font-semibold"> healthcare</span>, 
+        <span className="text-emerald-400 font-semibold"> financial</span>, and academic sectors, I&apos;m passionate about solving
         <span className="text-emerald-400 font-semibold">
           {" "}
           real-world challenges
         </span>
-        , scaling applications using
-        <span className="text-emerald-400 font-semibold"> Docker</span>,
-        <span className="text-emerald-400 font-semibold"> AWS</span>, and
-        <span className="text-emerald-400 font-semibold"> Redis</span>, and
-        exploring
-        <span className="text-emerald-400 font-semibold">
-          {" "}
-          emerging technologies
-        </span>
-        through continuous learning and
-        <span className="text-emerald-400 font-semibold">
-          {" "}
-          open-source contributions
-        </span>
-        .
+        , streamlining data workflows, and delivering highly available software that creates measurable value for users and organizations.
       </p>
     </section>
   );

@@ -20,14 +20,6 @@ const projects: Project[] = [
       "Built a full-stack productivity platform that enables users to create, organize, and track tasks. Integrated OpenAI API to provide smart suggestions and productivity insights. Features JWT auth, role-based access, and real-time analytics. Deployed on AWS using Docker and PostgreSQL.",
   },
   {
-    title: "DevConnect",
-    github: "https://github.com/vishalmanchikanti/devconnect",
-    stack: ["Next.js", "Firebase", "Tailwind", "TypeScript"],
-    summaryShort: "A social network for developers to connect and collaborate.",
-    summaryLong:
-      "Created a developer-focused social platform with profile creation, post feeds, and real-time messaging. Utilized Firebase for authentication and storage, and Next.js for a highly responsive frontend. Designed to foster tech collaboration and open-source contributions.",
-  },
-  {
     title: "Tic-Tac-Toe",
     github: "https://github.com/vishalmanchikanti/tic-tac-toe-react",
     stack: ["React", "HTML", "CSS", "Vite"],

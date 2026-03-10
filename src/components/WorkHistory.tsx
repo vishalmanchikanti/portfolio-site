@@ -11,17 +11,35 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
-    role: "Full Stack Developer",
-    company: "Texas Tech University – IT Help Central",
-    timeline: " Oct 2023 – May 2025",
+    role: "Full Stack Engineer",
+    company: "UnitedHealth Group",
+    timeline: " Nov 2024 – Present",
+    stack: [
+      "Java",
+      "Spring Boot",
+      "Python",
+      "FastAPI",
+      "React.js",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "REST APIs",
+    ],
+    summary:
+      "At UnitedHealth Group, I engineer scalable full-stack applications to optimize high-volume healthcare operations and claims processing. Leveraging Java, Spring Boot, and React.js, I develop secure, HIPAA-compliant REST APIs and responsive user interfaces. I optimize PostgreSQL databases for complex data management and deploy microservices utilizing AWS and Docker. My focus on performance tuning and regulatory compliance ensures highly reliable, efficient solutions for mission-critical enterprise systems.",
+  },
+  {
+    role: "Graduate Assistant",
+    company: "Texas Tech University",
+    timeline: " Oct 2023 – Nov 2024",
     stack: ["SQL", "HTML/CSS", "React.js", "ServiceNow", "Power BI"],
     summary:
       "At Texas Tech University, I modernized internal IT systems used by faculty and staff. I automated ticketing workflows, refactored SQL queries, and improved performance across legacy systems. I designed responsive UI components using HTML/CSS and React.js and built dashboards to visualize data insights using Power BI. My work enhanced operational efficiency and reduced manual processing time. I also trained new student assistants and contributed to knowledge base documentation. This role showcased my ability to apply full-stack skills in a collaborative university IT environment focused on reliability and support.",
   },
   {
-    role: "Software Engineer Intern",
-    company: "LTI Mindtree",
-    timeline: "May 2022 – Jun 2023",
+    role: "Full Stack Engineer",
+    company: "Charles Schwab",
+    timeline: "March 2020 – May 2023",
     stack: [
       "Java",
       "Spring Boot",
@@ -32,7 +50,7 @@ const experiences: Experience[] = [
       "JUnit",
     ],
     summary:
-      "At LTI Mindtree, I developed backend APIs for enterprise-grade applications using Java and Spring Boot. I implemented RESTful services, optimized PostgreSQL queries, and containerized microservices with Docker. I participated in CI/CD pipeline creation using Jenkins and collaborated in Agile sprints to deliver tested, production-ready features. My role also included writing unit and integration tests, debugging service interactions, and ensuring scalable deployments on AWS. This experience enhanced my understanding of service-oriented architecture and backend reliability in high-traffic enterprise environments.",
+      "At Charles Schwab, I developed backend APIs for fintech applications using Java and Spring Boot. I implemented RESTful services, optimized PostgreSQL queries, and containerized microservices with Docker. I participated in CI/CD pipeline creation using Jenkins and collaborated in Agile sprints to deliver tested, production-ready features. My role also included writing unit and integration tests, debugging service interactions, and ensuring scalable deployments on AWS. This experience enhanced my understanding of service-oriented architecture and backend reliability in high-traffic enterprise environments.",
   },
 ];
 
@@ -49,7 +67,7 @@ const WorkHistory: React.FC = () => {
 
       {/* Grid of job cards */}
       <div className="flex justify-center">
-        <div className="grid grid-cols-1 sm:grid-cols-2  gap-35 text-center">
+        <div className="grid grid-cols-1 sm:grid-cols-3  gap-6 justify-items-center">
           {experiences.map((exp, idx) => (
             <div
               key={idx}
